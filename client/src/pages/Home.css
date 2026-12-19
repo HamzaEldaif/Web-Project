@@ -1,0 +1,68 @@
+/* ===== Home page (all classes start with "home-" to avoid clashing with other pages) ===== */
+.home-page { padding: 28px 16px 48px; }
+.home-inner { max-width: 1100px; margin: 0 auto; }
+
+.home-page h1 { color: var(--neon); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+.home-intro { color: #aaa; margin-bottom: 24px; line-height: 1.6; }
+
+/* ----- Search / filter / sort controls ----- */
+.home-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.home-field { display: flex; flex-direction: column; gap: 6px; }
+.home-field label { color: #aaa; font-size: .85em; }
+.home-field input,
+.home-field select {
+  background: var(--field); color: #fff; border: 1px solid transparent;
+  border-radius: 4px; padding: 10px; font-size: 1em; outline: none;
+}
+.home-field input:focus,
+.home-field select:focus { border-color: var(--neon); }
+.home-field select option { background: #333; color: #fff; }
+
+.home-count { color: #aaa; font-size: .9em; margin-bottom: 16px; }
+
+/* ----- Cards ----- */
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 18px;
+}
+.home-card {
+  background: #222; border: 1px solid #333; border-radius: 6px; padding: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.6);
+}
+.home-card:hover { border-color: var(--neon); }
+.home-card h3 { color: var(--neon); margin-bottom: 4px; }
+.home-meta { color: #aaa; font-size: .85em; margin-bottom: 10px; }
+.home-card ul { list-style: none; padding: 0; display: grid; gap: 4px; font-size: .95em; margin-bottom: 12px; }
+.home-total { font-weight: 700; }
+
+.home-empty { color: #aaa; text-align: center; padding: 40px 0; }
+/* ----- Title row, buttons, messages (API version) ----- */
+.home-title-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; margin-bottom: 8px; }
+.home-title-row h1 { margin-bottom: 0; }
+.home-login-hint { color: #aaa; font-size: .9em; }
+.home-login-hint a { color: var(--neon); font-weight: 700; }
+
+.home-btn {
+  display: inline-block; background: transparent; color: var(--neon); border: 1px solid var(--neon);
+  border-radius: 4px; padding: 6px 14px; font-size: .9em; font-weight: 700; text-decoration: none; cursor: pointer;
+}
+.home-btn:hover { box-shadow: 0 0 12px rgba(0,255,0,.35); }
+.home-btn.primary { background: var(--neon); color: #000; }
+.home-btn.danger { color: #ff5c5c; border-color: #ff5c5c; }
+.home-btn.danger:hover { box-shadow: 0 0 12px rgba(255,92,92,.4); }
+.home-btn:disabled { opacity: .6; cursor: wait; }
+
+.home-banner { border-radius: 4px; padding: 10px 14px; margin-bottom: 16px; font-size: .95em; }
+.home-banner.success { background: rgba(0,255,0,.1); border: 1px solid var(--neon); color: var(--neon); }
+.home-banner.error { background: rgba(255,92,92,.1); border: 1px solid #ff5c5c; color: #ff5c5c; }
+
+.home-owner { color: #aaa; font-size: .8em; margin-top: 4px; }
+.home-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; }
+.home-confirm { font-size: .85em; flex-basis: 100%; }
+.home-empty .home-btn { margin-top: 12px; }
