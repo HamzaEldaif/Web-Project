@@ -2,20 +2,29 @@
 
 A full-stack web application for browsing and managing exercises. Visitors can search, filter and sort exercises. Registered users can add exercises and edit or delete **only the ones they created**.
 
-Built for the course *Web Applications Programming and Engineering* (Milestone 1: React SPA, Milestone 2: MERN).
+Built for the course *Web Applications Programming and Engineering* (semester group project).
+
+## Deployed application
+
+- React client: https://web-project-q9c6.onrender.com
+- API base URL: https://fitness-api-hbcu.onrender.com
+
+The API runs on a free Render instance, so the first request after a period of inactivity can take about a minute.
 
 ## Technologies
 
 - **Client:** React 19, React Router, Vite
-- **Server:** Node.js, Express 4, Mongoose
+- **Server:** Node.js, Express 4, Mongoose 9
 - **Database:** MongoDB (MongoDB Atlas when deployed)
 - **Auth:** bcryptjs password hashing, `express-session` sessions stored in MongoDB, HTTP-only cookies
 - **Hosting:** Render (Static Site for the client, Web Service for the API)
 
 ## Features
 
-- Milestone 1 features are kept: routes (Home, Calculator, About, Login, Register), shared header, responsive layout, and search/filter + sort working together.
-- Exercises are loaded from the Express API (no mock data).
+- Pages: Home (exercise list), Calculator, About, Login, Register, Add exercise, Edit exercise, with a shared header.
+- Responsive layout for desktop and mobile.
+- Search, type filter and sort working together on the exercise list.
+- Exercises are loaded from the Express API and stored in MongoDB.
 - Register, login and logout with cookie-based sessions.
 - Create, read, update and delete exercises through the API.
 - Only logged-in users can create. Only the owner can update or delete (enforced on the server).
@@ -114,11 +123,6 @@ Status codes: 200/201 success, 400 invalid data, 401 not logged in, 403 not the 
 
    Rule 1 sends API calls through the client address, so the session cookie is a first-party cookie and also works in private/incognito windows. Rule 2 prevents a 404 when a page such as `/login` is refreshed.
 5. Optional: run `npm run seed` once against the hosted database (set `MONGODB_URI` in your local `server/.env`).
-
-## Deployed URLs
-
-- React client: `https://...onrender.com`
-- API base URL: `https://...onrender.com`
 
 ## Contribution summary
 
